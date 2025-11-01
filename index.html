@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Stretch goals
+PS: Only if you want to go above & beyond
+
+Add a "New Game" button
+Highlight the leader
+Add a few more counters
+(e.g. period, fouls, timer)
+Change the design -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="scoreboard">
+        <div class="score-section">
+            <h2 class="team-label">HOME</h2>
+            <div class="score-display">
+                <span class="digit" id="scoreDisplay">0</span>
+            </div>
+            <div class="button-group">
+                <button class="score-btn" onclick="onePlus()">+1</button>
+                <button class="score-btn" onclick="twoPlus()">+2</button>
+                <button class="score-btn" onclick="threePlus()">+3</button>
+            </div>
+        </div>
+
+
+        <button class="new-btn" onclick="reset()">New Game</button>
+
+
+        <div class="score-section">
+            <h2 class="team-label">GUEST</h2>
+            <div class="score-display">
+                <span class="digit" id="guestScore">0</span>
+            </div>
+            <div class="button-group">
+                <button class="score-btn" onclick="onePlusg()">+1</button>
+                <button class="score-btn" onclick="twoPlusg()">+2</button>
+                <button class="score-btn" onclick="threePlusg()">+3</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+
+</html>
